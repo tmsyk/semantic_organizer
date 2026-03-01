@@ -1,0 +1,19 @@
+# Image processing
+Pillow>=10.0.0
+opencv-python-headless>=4.9.0
+
+# CLIP / Sentence-Transformers
+sentence-transformers>=2.7.0
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Database
+# SQLite is bundled with Python; ChromaDB is optional:
+# chromadb>=0.4.0
+
+# UI
+flet>=0.22.0
+
+# Utilities
+numpy>=1.26.0
+tqdm>=4.66.0
